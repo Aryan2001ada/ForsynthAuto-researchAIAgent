@@ -1,0 +1,29 @@
+# Per-iteration artifacts (mirrors Karpathy's results.tsv pattern — accumulate untracked,
+# git history reflects only kept iterations and human-written summaries)
+waves/wave_*/philosophies/
+
+# Personal settings overrides
+.claude/settings.local.json
+
+# Subagent worktrees (the Agent tool with isolation:"worktree" creates these
+# inside the repo at .claude/worktrees/<id>/ and writes a separate branch per
+# worktree). Don't commit them.
+.claude/worktrees/
+
+# Hook diagnostic logs (out-of-tree but documented here)
+# /tmp/forsynth-* — created out of tree, not affected by .gitignore
+
+# Worktrees placed adjacent to repo by the harness
+../forsynth-wave-*/
+
+# Editor and OS noise
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+
+# Python scratch (if any utilities are used to read .xlsx)
+__pycache__/
+*.pyc
+.venv/
